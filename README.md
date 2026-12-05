@@ -117,10 +117,6 @@ These are **questions to explore**, not verified findings of the repository.
 - Summarize verified findings with metrics and methodology.
 - Add reproducible analysis scripts or notebooks, if needed.
 
-## 🤝 Contributing
-
-Suggestions, improvements, and contributions are welcome. You can open an issue or submit a pull request with your proposed changes.
-
 ## 👤 Author
 
 **Sanketh**  
